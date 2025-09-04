@@ -2,7 +2,7 @@ section.gallery{
   width: 100%;
   max-width: 80rem;
   padding: 2.5rem 2rem;
-  margin-inline-start: auto;
+  margin-inline: auto;
 
   & header{
     text-align: center;
